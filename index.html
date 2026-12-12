@@ -1,0 +1,1718 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Olga Ikaeva — Private Legal & International Advisory</title>
+  <style>
+    :root {
+      --bg: #FAF8F5;
+      --bg-alt: #F2EEE8;
+      --surface: #FFFFFF;
+      --text: #1C1C1C;
+      --charcoal-btn: #18181B;
+      --charcoal-deep: #18181B;
+      --charcoal-footer: #121214;
+      --muted: #625E58;
+      --accent: #8F6D3F;
+      --accent-dark: #6E512B;
+      --border: #E2DBD0;
+      --border-subtle: rgba(24, 24, 27, 0.16);
+      --font-serif: Georgia, 'Times New Roman', serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      min-height: 76px;
+      gap: 20px;
+      padding: 10px 0;
+    }
+
+    .nav-left {
+      display: flex;
+      gap: 22px;
+      flex-wrap: wrap;
+    }
+
+    .nav-right {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .nav-left a, .nav-right a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      transition: color 0.2s;
+    }
+
+    .nav-left a:hover, .nav-right a:hover {
+      color: var(--text);
+    }
+
+    .brand {
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: 25px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      color: var(--text);
+    }
+
+    .brand span {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 9.5px;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-top: -2px;
+    }
+
+    /* Light pill buttons & language switcher */
+    .lang-switcher {
+      display: flex;
+      gap: 4px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .lang-btn {
+      border: 1px solid transparent;
+      background: transparent;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 5px 9px;
+      border-radius: 999px;
+      cursor: pointer;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      background: var(--charcoal-btn);
+      color: #FAF8F5;
+    }
+
+    .lang-btn.active {
+      background: var(--charcoal-btn);
+      color: #FAF8F5;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 40px 0 64px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-top-tag {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(56px, 8.8vw, 114px);
+      font-weight: 400;
+      line-height: 0.94;
+      text-align: center;
+      letter-spacing: -0.015em;
+      margin-bottom: 12px;
+      color: var(--text);
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.86fr 1.28fr 0.86fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 26px 24px;
+      border-radius: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .step-code {
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .hero-card h2 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 600;
+      line-height: 1.22;
+      margin-bottom: 12px;
+      color: var(--text);
+    }
+
+    .hero-card p {
+      font-size: 13.5px;
+      line-height: 1.58;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .hero-portrait-wrap {
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      padding: 0 4px;
+      background: radial-gradient(circle at 50% 55%, rgba(226, 219, 208, 0.6) 0%, transparent 72%);
+    }
+
+    .hero-portrait-wrap img {
+      width: 100%;
+      max-width: 490px;
+      height: auto;
+      max-height: 610px;
+      object-fit: contain;
+      object-position: bottom center;
+      display: block;
+      -webkit-mask-image: radial-gradient(ellipse 68% 82% at 50% 54%, #000 78%, transparent 99%);
+      mask-image: radial-gradient(ellipse 68% 82% at 50% 54%, #000 78%, transparent 99%);
+    }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: var(--charcoal-btn);
+      color: #FAF8F5;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 13px 24px;
+      border-radius: 999px;
+      transition: background 0.2s ease, transform 0.2s ease;
+      width: fit-content;
+    }
+
+    .btn-primary:hover {
+      background: #222222;
+      transform: translateY(-1px);
+    }
+
+    /* Ticker */
+    .ticker {
+      background: var(--charcoal-btn);
+      color: #FAF8F5;
+      padding: 14px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .ticker-track {
+      display: inline-block;
+      animation: marquee 28s linear infinite;
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .ticker-track span {
+      margin: 0 18px;
+      color: #D5BC96;
+    }
+
+    @keyframes marquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Sections */
+    section {
+      padding: 88px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-kicker {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(36px, 4.8vw, 58px);
+      font-weight: 400;
+      line-height: 1.08;
+      margin-bottom: 48px;
+      max-width: 780px;
+      color: var(--text);
+    }
+
+    .section-heading em {
+      font-style: italic;
+      color: var(--accent);
+    }
+
+    /* Competencies */
+    .comp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 28px;
+    }
+
+    .comp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .comp-card.featured {
+      grid-column: 1 / -1;
+      background: var(--bg-alt);
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .badge {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      transition: all 0.2s ease;
+      cursor: default;
+    }
+
+    .badge:hover {
+      background: var(--charcoal-btn);
+      border-color: var(--charcoal-btn);
+      color: #FAF8F5;
+    }
+
+    .comp-card h3 {
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 600;
+      line-height: 1.18;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .comp-card p {
+      font-size: 15px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .comp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .comp-list li {
+      font-size: 14px;
+      padding-left: 18px;
+      position: relative;
+      color: var(--text);
+    }
+
+    .comp-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .tour-highlight {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .tour-highlight strong {
+      display: block;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      margin-bottom: 8px;
+      color: var(--accent-dark);
+    }
+
+    /* Experience */
+    .exp-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 44px;
+      align-items: stretch;
+    }
+
+    .exp-left-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 28px;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      flex: 1;
+    }
+
+    .timeline-item {
+      padding-left: 24px;
+      border-left: 2px solid var(--accent);
+    }
+
+    .timeline-year {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .timeline-item h3 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 600;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .timeline-item p {
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .lang-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 28px;
+    }
+
+    .lang-box h3 {
+      font-family: var(--font-serif);
+      font-size: 26px;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .lang-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      font-size: 14px;
+    }
+
+    .lang-pill {
+      background: var(--bg);
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-subtle);
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .lang-pill:hover {
+      background: var(--charcoal-btn);
+      border-color: var(--charcoal-btn);
+      color: #FAF8F5;
+    }
+
+    .lang-pill:hover span {
+      color: #D2CFC9;
+    }
+
+    .lang-pill strong {
+      display: block;
+      font-size: 13px;
+    }
+
+    .lang-pill span {
+      font-size: 12px;
+      color: var(--muted);
+      transition: color 0.2s ease;
+    }
+
+    .exp-right-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .travel-photo-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      height: 100%;
+      display: flex;
+    }
+
+    .travel-photo-frame img {
+      width: 100%;
+      height: 100%;
+      min-height: 620px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+    }
+
+    /* Lifestyle */
+    .lifestyle-header {
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: end;
+      margin-bottom: 48px;
+    }
+
+    .lifestyle-header .section-heading {
+      margin-bottom: 0;
+    }
+
+    .lifestyle-intro {
+      color: var(--muted);
+      font-size: 16px;
+      padding-bottom: 6px;
+      border-left: 2px solid var(--accent);
+      padding-left: 20px;
+    }
+
+    .lifestyle-editorial {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 32px;
+      align-items: stretch;
+    }
+
+    .life-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 12px 32px rgba(24, 24, 27, 0.04);
+    }
+
+    .life-photo-box {
+      position: relative;
+      width: 100%;
+      height: 560px;
+      overflow: hidden;
+      background: var(--bg-alt);
+    }
+
+    .life-photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.6s ease;
+    }
+
+    .life-card:hover .life-photo-box img {
+      transform: scale(1.025);
+    }
+
+    .life-card.moto .life-photo-box img {
+      object-position: center 28%;
+    }
+
+    .life-card.dance .life-photo-box img {
+      object-position: center 15%;
+    }
+
+    .life-tag {
+      position: absolute;
+      top: 18px;
+      left: 18px;
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--border-subtle);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text);
+      transition: all 0.2s ease;
+    }
+
+    .life-card:hover .life-tag {
+      background: var(--charcoal-btn);
+      border-color: var(--charcoal-btn);
+      color: #FAF8F5;
+    }
+
+    .life-caption {
+      padding: 28px 32px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      border-top: 1px solid var(--border);
+    }
+
+    .life-caption strong {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 600;
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .life-caption p {
+      font-size: 15px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    /* doTERRA */
+    .aroma-box {
+      background: var(--bg-alt);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 48px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .aroma-steps {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .aroma-step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+    }
+
+    .aroma-step strong {
+      display: block;
+      font-size: 15px;
+      margin-bottom: 4px;
+      color: var(--accent-dark);
+    }
+
+    .aroma-step p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-section {
+      background-color: var(--charcoal-deep);
+      background-image: radial-gradient(circle at 25% 50%, rgba(143, 109, 63, 0.14) 0%, transparent 65%);
+      color: #FAF8F5;
+      border-bottom: none;
+    }
+
+    .contact-layout {
+      display: grid;
+      grid-template-columns: 0.78fr 1.22fr;
+      gap: 56px;
+      align-items: center;
+    }
+
+    .contact-photo-wrap {
+      position: relative;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(250, 248, 245, 0.22);
+      background: #121214;
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.32);
+    }
+
+    .contact-photo-wrap img {
+      width: 100%;
+      height: 460px;
+      object-fit: cover;
+      object-position: center 15%;
+      display: block;
+    }
+
+    .contact-content {
+      text-align: left;
+    }
+
+    .contact-section .section-heading {
+      margin: 0 0 20px;
+      color: #FAF8F5;
+    }
+
+    .contact-section .section-heading em {
+      color: #DFC79E;
+    }
+
+    .contact-desc {
+      max-width: 580px;
+      margin: 0 0 36px;
+      color: #D0CCC4;
+      font-size: 16px;
+    }
+
+    .contact-buttons {
+      display: flex;
+      justify-content: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .btn-contact {
+      min-width: 142px;
+      text-align: center;
+      padding: 15px 26px;
+      border-radius: 999px;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid rgba(250, 248, 245, 0.22);
+      background: rgba(255, 255, 255, 0.05);
+      color: #FAF8F5;
+      transition: all 0.2s ease;
+    }
+
+    .btn-contact:hover {
+      background: #FAF8F5;
+      border-color: #FAF8F5;
+      color: #18181B;
+    }
+
+    footer {
+      background: var(--charcoal-footer);
+      color: #9A958E;
+      padding: 28px 0;
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      border-top: 1px solid rgba(250, 248, 245, 0.08);
+    }
+
+    .footer-wrap {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    @media (max-width: 980px) {
+      .nav-wrap {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .nav-left, .nav-right {
+        justify-content: center;
+      }
+
+      .hero-grid,
+      .comp-grid,
+      .comp-card.featured,
+      .exp-layout,
+      .lifestyle-header,
+      .lifestyle-editorial,
+      .aroma-box,
+      .contact-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-title {
+        margin-bottom: 24px;
+      }
+
+      .hero-portrait-wrap {
+        order: -1;
+      }
+
+      .travel-photo-frame img {
+        min-height: 460px;
+        max-height: 620px;
+      }
+
+      .life-photo-box {
+        height: 440px;
+      }
+
+      .aroma-box {
+        padding: 28px 22px;
+      }
+
+      .contact-photo-wrap {
+        max-width: 420px;
+        margin: 0 auto;
+      }
+
+      .contact-photo-wrap img {
+        height: 420px;
+      }
+
+      .contact-content {
+        text-align: center;
+      }
+
+      .contact-desc {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .contact-buttons {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<script>
+const translations = {
+  "ru": {
+    "e1": "Компетенции",
+    "e2": "Опыт и языки",
+    "e3": "Личность",
+    "e4": "\n        Olga Ikaeva\n        <span>Private Practice &amp; Advisory</span>\n",
+    "e5": "doTERRA",
+    "e6": "Контакты",
+    "e7": "PRIVATE LEGAL & INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES",
+    "e8": "МИР <em>без</em> ГРАНИЦ",
+    "e9": "01 // ДЛЯ ИНОСТРАННЫХ ГРАЖДАН В РФ",
+    "e10": "Юридическая помощь, правовая защита и сопровождение в России. Более 15 лет в юриспруденции.",
+    "e11": "Полное сопровождение иностранных гостей и бизнеса: от правовых консультаций до культурной и деловой адаптации на английском, итальянском и испанском языках.",
+    "e12": "Подробнее",
+    "e13": "02 // МОСТЫ В ЕВРОПУ",
+    "e14": "Настраиваю надёжные мосты из России в Европу: переговоры, выставки и закупки.",
+    "e15": "10 лет организации участия компаний в международных выставках и переговорах. Подбор бизнес-партнеров под ваш запрос, посещение производств.",
+    "e16": "Связаться со мной",
+    "e17": "\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n",
+    "e18": "03 // ATELIER OF COMPETENCIES",
+    "e19": "Чем я могу быть <em>полезна.</em>",
+    "e20": "Юридическая помощь в РФ",
+    "e21": "Персональный гид (EN / IT / ES)",
+    "e22": "Сопровождение сделок и визитов",
+    "e23": "Юридическая поддержка и услуги персонального сопровождающего в России",
+    "e24": "Помогаю иностранным гражданам, экспатам и зарубежным компаниям уверенно чувствовать себя в России. Сочетаю профессиональную юридическую защиту и персональное сопровождение с возможностью общения на английском, итальянском и испанском языках.",
+    "e25": "Правовые консультации, проверка документов и защита интересов иностранных граждан в России",
+    "e26": "Индивидуальное сопровождение: культурная программа, логистика, бытовые и деловые вопросы",
+    "e27": "Перевод и коммуникация при взаимодействии с российскими организациями и партнёрами",
+    "e28": "Переговоры (EN / IT / ES)",
+    "e29": "Международные выставки",
+    "e30": "Поиск партнёров в Европе",
+    "e31": "Международная кооперация, переговоры, поставки и выставки",
+    "e32": "Помогаю российскому бизнесу и частным лицам выстраивать прямые связи с европейскими и международными партнёрами. Опираюсь на 10-летний практический опыт организации переговоров между российскими и зарубежными компаниями, а также сопровождения участия в международных выставках.",
+    "e33": "Подготовка и личное сопровождение деловых переговоров с европейскими и международными партнёрами",
+    "e34": "Организация участия компаний в международных отраслевых выставках «под ключ»",
+    "e35": "Снятие языкового и кросс-культурного барьера в международной коммуникации",
+    "e36": "Гражданское право",
+    "e37": "Договорная работа",
+    "e38": "Банкротство физлиц",
+    "e39": "Гражданское, земельное, жилищное право, банкротство граждан",
+    "e40": "Непрерывная практика в юриспруденции с 2011 года и профильное высшее образование по специализации «Гражданское право». Обеспечиваю правовую защиту во внесудебном и судебном порядке.",
+    "e41": "Разработка, правовой аудит и согласование договоров любой сложности",
+    "e42": "Представление интересов в суде",
+    "e43": "Байинг в Европе",
+    "e44": "Товары из США и Европы",
+    "e45": "Закупки товаров за рубежом",
+    "e46": "Помогаю находить, проверять и приобретать товары в США и Европе.",
+    "e47": "Поиск нужных позиций, брендов или поставщиков за рубежом и прямые переговоры с продавцами",
+    "e48": "Организация выкупа и сопровождение логистической цепочки до получения",
+    "e49": "Помощь с оплатой рублями",
+    "e50": "Для физлиц",
+    "e51": "Путешествия",
+    "e52": "Организация камерных туров в Италию, Францию, другие страны Европы",
+    "e53": "Индивидуальные путешествия с глубоким погружением в культуру, гастрономию, архитектуру и атмосферу регионов без суеты массового туризма.",
+    "e54": "✦ Ближайшее направление",
+    "e55": "Нормандия и Бретань, Франция — <strong>май–июнь 2027 года</strong>.",
+    "e56": "04 // HERITAGE & TRACK RECORD",
+    "e57": "Опыт, языки и <em>дороги</em> мира.",
+    "e58": "2013 — н.в.",
+    "e59": "Международное бизнес-сопровождение",
+    "e60": "Организация переговоров между российскими, европейскими и другими иностранными компаниями; полное сопровождение участия в международных выставках.",
+    "e61": "2011 — н.в.",
+    "e62": "Юридическая практика",
+    "e63": "Более 15 лет в юриспруденции: договорная работа, правовая защита и консалтинг.",
+    "e64": "Высшее юридическое образование",
+    "e65": "Диплом юриста, специализация — «Гражданское право».",
+    "e66": "2006 — н.в.",
+    "e67": "Автопутешествия и география без границ",
+    "e68": "Путешествую с 2006 года. Проехала на автомобиле из Новосибирска до Гибралтара и обратно — 20 000 км пути через всю Европу. Посетила более 35 стран.",
+    "e69": "Языковой портфель",
+    "e70": "English — B2",
+    "e71": "Свободный",
+    "e72": "Italiano — B2",
+    "e73": "Свободный",
+    "e74": "Español — B2",
+    "e75": "Свободный",
+    "e76": "Türkçe & Français & ქართული",
+    "e77": "В процессе изучения",
+    "e78": "Фото с международной выставки или деловой поездки — Olga Ikaeva",
+    "e79": "05 // CHARACTER & RHYTHM",
+    "e80": "Скорость дороги и <em>энергия</em> танца.",
+    "e81": "\n            За пределами юридических контрактов и международных переговоров я черпаю энергию в движении и характере.\n          ",
+    "e82": "01 // DRIVE & FREEDOM",
+    "e83": "Мотоцикл",
+    "e84": "Любовь на всю жизнь.",
+    "e85": "02 // PASSION & RHYTHM",
+    "e86": "Кавказские танцы",
+    "e87": "Это огонь и пламя в моей душе.",
+    "e88": "06 // AROMA & SENSORY CULTURE",
+    "e89": "Эфирные масла <em>doTERRA.</em>",
+    "e90": "\n              Исследую мир чистых эфирных масел doTERRA, тестирую ароматы и их влияние на эмоциональный баланс, концентрацию и восстановление энергии. Уверена в силе их влияния на здоровье, иммунитет и прекрасное самочувствие. С удовольствием делюсь опытом и провожу индивидуальные ароматестирования под ваш запрос.\n            ",
+    "e91": "Записаться на тестирование",
+    "e92": "01. Сенсорное тестирование ароматов",
+    "e93": "Знакомство с чистыми эфирными маслами и откликом вашего организма на разные группы ароматов.",
+    "e94": "02. Подбор ресурсного профиля",
+    "e95": "Формирование индивидуальных рекомендаций для фокуса, спокойствия, энергии и восстановления.",
+    "e96": "03. Практика применения",
+    "e97": "Простые и безопасные ритуалы использования масел в ритме насыщенной деловой жизни.",
+    "e98": "07 // PRIVATE CONCIERGE & CONTACT",
+    "e99": "Напишите мне <em>сейчас.</em>",
+    "e100": "Открыта к новым проектам, международному партнёрству и интересным задачам. Свяжитесь со мной в удобном мессенджере — мы сможем обсудить ваш запрос на русском, английском, итальянском или испанском языке.",
+    "e101": "Telegram",
+    "e102": "WhatsApp",
+    "e103": "Instagram",
+    "e104": "Позвонить",
+    "e105": "Olga Ikaeva — Private Legal & International Advisory",
+    "e106": "ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED"
+  },
+  "en": {
+    "e1": "Компетенции",
+    "e2": "Опыт и языки",
+    "e3": "Личность",
+    "e4": "\n        Olga Ikaeva\n        <span>Private Practice &amp; Advisory</span>\n",
+    "e5": "doTERRA",
+    "e6": "Контакты",
+    "e7": "PRIVATE LEGAL & INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES",
+    "e8": "WORLD <em>without</em> BORDERS",
+    "e9": "01 // FOR FOREIGN NATIONALS IN RUSSIA",
+    "e10": "Legal help, rights protection and accompaniment in Russia. Over 15 years in law.",
+    "e11": "Full accompaniment of foreign guests and businesses: from legal consultations to cultural and business adaptation in English, Italian and Spanish.",
+    "e12": "Learn more",
+    "e13": "02 // BRIDGES TO EUROPE",
+    "e14": "I build reliable bridges from Russia to Europe: negotiations, exhibitions and procurement.",
+    "e15": "10 years of organising company participation in international exhibitions and negotiations. Selection of business partners to match your request, factory visits.",
+    "e16": "Contact me",
+    "e17": "ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>",
+    "e18": "03 // ATELIER OF COMPETENCIES",
+    "e19": "How I can be <em>useful.</em>",
+    "e20": "Legal assistance in Russia",
+    "e21": "Personal guide (EN / IT / ES)",
+    "e22": "Support for deals and visits",
+    "e23": "Legal support and personal accompaniment services in Russia",
+    "e24": "I help foreign nationals, expats and foreign companies feel confident in Russia. I combine professional legal protection and personal accompaniment with the ability to communicate in English, Italian and Spanish.",
+    "e25": "Legal consultations, document review and protection of foreign nationals’ interests in Russia",
+    "e26": "Personal accompaniment: cultural programme, logistics, everyday and business matters",
+    "e27": "Translation and communication when dealing with Russian organisations and partners",
+    "e28": "Negotiations (EN / IT / ES)",
+    "e29": "International exhibitions",
+    "e30": "Finding partners in Europe",
+    "e31": "International cooperation, negotiations, supplies and exhibitions",
+    "e32": "I help Russian businesses and private individuals build direct ties with European and international partners. I rely on 10 years of practical experience organising negotiations between Russian and foreign companies, as well as accompanying participation in international exhibitions.",
+    "e33": "Preparation and personal accompaniment of business negotiations with European and international partners",
+    "e34": "Turnkey organisation of company participation in international trade exhibitions",
+    "e35": "Removing language and cross-cultural barriers in international communication",
+    "e36": "Civil law",
+    "e37": "Contract work",
+    "e38": "Personal bankruptcy",
+    "e39": "Civil, land, housing law, personal bankruptcy",
+    "e40": "Continuous practice in law since 2011 and a specialised higher education in civil law. I provide legal protection out of court and in court.",
+    "e41": "Drafting, legal review and approval of contracts of any complexity",
+    "e42": "Representation of interests in court",
+    "e43": "Buying in Europe",
+    "e44": "Goods from the USA and Europe",
+    "e45": "Procurement of goods abroad",
+    "e46": "I help find, vet and purchase goods in the USA and Europe.",
+    "e47": "Searching for needed items, brands or suppliers abroad and direct negotiations with sellers",
+    "e48": "Arranging purchase and accompanying the logistics chain until delivery",
+    "e49": "Help with payment in roubles",
+    "e50": "For individuals",
+    "e51": "Travel",
+    "e52": "Organisation of small-group tours to Italy, France and other European countries",
+    "e53": "Individual journeys with deep immersion into the culture, gastronomy, architecture and atmosphere of regions, without the bustle of mass tourism.",
+    "e54": "✦ Nearest destination",
+    "e55": "Normandy and Brittany, France — <strong>May–June 2027</strong>.",
+    "e56": "04 // HERITAGE & TRACK RECORD",
+    "e57": "Experience, languages and <em>roads</em> of the world.",
+    "e58": "2013 — present",
+    "e59": "International business accompaniment",
+    "e60": "Organisation of negotiations between Russian, European and other foreign companies; full support of participation in international exhibitions.",
+    "e61": "2011 — present",
+    "e62": "Legal practice",
+    "e63": "Over 15 years in law: contract work, legal protection and consulting.",
+    "e64": "Higher legal education",
+    "e65": "Law degree, specialisation — «Civil law».",
+    "e66": "2006 — present",
+    "e67": "Road trips and geography without borders",
+    "e68": "Travelling since 2006. Drove by car from Novosibirsk to Gibraltar and back — 20,000 km across Europe. Visited more than 35 countries.",
+    "e69": "Language portfolio",
+    "e70": "English — B2",
+    "e71": "Fluent",
+    "e72": "Italiano — B2",
+    "e73": "Fluent",
+    "e74": "Español — B2",
+    "e75": "Fluent",
+    "e76": "Türkçe & Français & ქართული",
+    "e77": "In progress",
+    "e78": "Photo from an international exhibition or a business trip — Olga Ikaeva",
+    "e79": "05 // CHARACTER & RHYTHM",
+    "e80": "The speed of the road and the <em>energy</em> of dance.",
+    "e81": "Beyond legal contracts and international negotiations, I draw energy from movement and character.",
+    "e82": "01 // DRIVE & FREEDOM",
+    "e83": "Motorcycle",
+    "e84": "A love for life.",
+    "e85": "02 // PASSION & RHYTHM",
+    "e86": "Caucasian dances",
+    "e87": "It is fire and flame in my soul.",
+    "e88": "06 // AROMA & SENSORY CULTURE",
+    "e89": "Essential oils <em>doTERRA.</em>",
+    "e90": "I explore the world of pure doTERRA essential oils, testing scents and their effect on emotional balance, focus and energy recovery. I believe in the power of their influence on health, immunity and well-being. I gladly share my experience and run individual aroma-testing sessions tailored to your request.",
+    "e91": "Book a testing session",
+    "e92": "Sensory aroma testing",
+    "e93": "Getting to know pure essential oils and your body’s response to different aroma groups.",
+    "e94": "Resource profile selection",
+    "e95": "Forming individual recommendations for focus, calm, energy and recovery.",
+    "e96": "Application practice",
+    "e97": "Simple and safe rituals for using oils in the rhythm of a busy business life.",
+    "e98": "Write to me",
+    "e99": "Write to me <em>now.</em>",
+    "e100": "Open to new projects, international partnership and interesting tasks. Reach me in a convenient messenger — we can discuss your request in Russian, English, Italian or Spanish.",
+    "e101": "Telegram",
+    "e102": "WhatsApp",
+    "e103": "Instagram",
+    "e104": "Call",
+    "e105": "Olga Ikaeva — Private Legal & International Advisory",
+    "e106": "ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED"
+  },
+  "it": {
+    "e1": "Компетенции",
+    "e2": "Опыт и языки",
+    "e3": "Личность",
+    "e4": "\n        Olga Ikaeva\n        <span>Private Practice &amp; Advisory</span>\n",
+    "e5": "doTERRA",
+    "e6": "Контакты",
+    "e7": "PRIVATE LEGAL & INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES",
+    "e8": "MONDO <em>senza</em> FRONTIERE",
+    "e9": "01 // PER STRANIERI IN RUSSIA",
+    "e10": "Assistenza legale, protezione dei diritti e accompagnamento in Russia. Oltre 15 anni nella giurisprudenza.",
+    "e11": "Accompagnamento completo di ospiti stranieri e imprese: dalle consulenze legali all’adattamento culturale e commerciale in inglese, italiano e spagnolo.",
+    "e12": "Scopri di più",
+    "e13": "02 // PONTI VERSO L'EUROPA",
+    "e14": "Costruisco ponti affidabili dalla Russia all'Europa: negoziati, fiere e approvvigionamenti.",
+    "e15": "10 anni di organizzazione della partecipazione delle aziende a fiere e negoziati internazionali. Selezione di partner commerciali su misura, visite a stabilimenti.",
+    "e16": "Contattami",
+    "e17": "ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>",
+    "e18": "03 // ATELIER OF COMPETENCIES",
+    "e19": "Come posso essere <em>utile.</em>",
+    "e20": "Assistenza legale in Russia",
+    "e21": "Guida personale (EN / IT / ES)",
+    "e22": "Accompagnamento di transazioni e visite",
+    "e23": "Supporto legale e servizi di accompagnamento personale in Russia",
+    "e24": "Aiuto cittadini stranieri, expat e aziende estere a sentirsi sicuri in Russia. Unisco protezione legale professionale e accompagnamento personale, con possibilità di comunicare in inglese, italiano e spagnolo.",
+    "e25": "Consulenze legali, verifica documenti e protezione degli interessi dei cittadini stranieri in Russia",
+    "e26": "Accompagnamento individuale: programma culturale, logistica, questioni quotidiane e commerciali",
+    "e27": "Traduzione e comunicazione nell’interazione con organizzazioni e partner russi",
+    "e28": "Negoziati (EN / IT / ES)",
+    "e29": "Fiere internazionali",
+    "e30": "Ricerca di partner in Europa",
+    "e31": "Cooperazione internazionale, negoziati, forniture e fiere",
+    "e32": "Aiuto imprese russe e privati a costruire collegamenti diretti con partner europei e internazionali. Mi appoggio a 10 anni di esperienza pratica nell’organizzazione di negoziati tra aziende russe e straniere e nell’accompagnamento a fiere internazionali.",
+    "e33": "Preparazione e accompagnamento personale di negoziati commerciali con partner europei e internazionali",
+    "e34": "Organizzazione chiavi in mano della partecipazione delle aziende a fiere settoriali internazionali",
+    "e35": "Rimozione delle barriere linguistiche e cross-culturali nella comunicazione internazionale",
+    "e36": "Diritto civile",
+    "e37": "Lavoro contrattuale",
+    "e38": "Fallimento dei privati",
+    "e39": "Diritto civile, fondiario, abitativo, fallimento dei privati",
+    "e40": "Pratica continua nella giurisprudenza dal 2011 e una laurea specialistica in diritto civile. Garantisco la protezione legale in via stragiudiziale e giudiziale.",
+    "e41": "Redazione, audit legale e approvazione di contratti di qualsiasi complessità",
+    "e42": "Rappresentanza degli interessi in tribunale",
+    "e43": "Acquisti in Europa",
+    "e44": "Prodotti dagli USA e Europa",
+    "e45": "Acquisto di beni all’estero",
+    "e46": "Aiuto a trovare, verificare e acquistare beni negli USA e in Europa.",
+    "e47": "Ricerca di articoli, marchi o fornitori all’estero e negoziati diretti con i venditori",
+    "e48": "Organizzazione del riscatto e accompagnamento della catena logistica fino alla consegna",
+    "e49": "Aiuto con il pagamento in rubli",
+    "e50": "Per privati",
+    "e51": "Viaggi",
+    "e52": "Organizzazione di tour in piccolo gruppo in Italia, Francia e altri paesi europei",
+    "e53": "Viaggi individuali con immersione profonda nella cultura, gastronomia, architettura e atmosfera delle regioni, senza la confusione del turismo di massa.",
+    "e54": "✦ Prossima destinazione",
+    "e55": "Normandia e Bretagna, Francia — <strong>maggio–giugno 2027</strong>.",
+    "e56": "04 // HERITAGE & TRACK RECORD",
+    "e57": "Esperienza, lingue e <em>strade</em> del mondo.",
+    "e58": "2013 — oggi",
+    "e59": "Accompagnamento d’affari internazionale",
+    "e60": "Organizzazione di negoziati tra aziende russe, europee e altre straniere; accompagnamento completo alla partecipazione a fiere internazionali.",
+    "e61": "2011 — oggi",
+    "e62": "Pratica legale",
+    "e63": "Oltre 15 anni nella giurisprudenza: lavoro contrattuale, protezione legale e consulenza.",
+    "e64": "Laurea in giurisprudenza",
+    "e65": "Diploma di giurista, specializzazione — «Diritto civile».",
+    "e66": "2006 — oggi",
+    "e67": "Viaggi in auto e geografia senza confini",
+    "e68": "Viaggio dal 2006. Ho percorso in auto da Novosibirsk a Gibilterra e ritorno — 20.000 km attraverso tutta l'Europa. Ho visitato più di 35 paesi.",
+    "e69": "Portfolio linguistico",
+    "e70": "English — B2",
+    "e71": "Corrente",
+    "e72": "Italiano — B2",
+    "e73": "Corrente",
+    "e74": "Español — B2",
+    "e75": "Corrente",
+    "e76": "Türkçe & Français & ქართული",
+    "e77": "In corso",
+    "e78": "Foto da una fiera internazionale o da un viaggio d’affari — Olga Ikaeva",
+    "e79": "05 // CHARACTER & RHYTHM",
+    "e80": "La velocità della strada e l'<em>energia</em> della danza.",
+    "e81": "Oltre i contratti legali e le negoziazioni internazionali, traggo energia dal movimento e dal carattere.",
+    "e82": "01 // DRIVE & FREEDOM",
+    "e83": "Motocicletta",
+    "e84": "Un amore per tutta la vita.",
+    "e85": "02 // PASSION & RHYTHM",
+    "e86": "Danze caucasiche",
+    "e87": "È fuoco e fiamma nella mia anima.",
+    "e88": "06 // AROMA & SENSORY CULTURE",
+    "e89": "Oli essenziali <em>doTERRA.</em>",
+    "e90": "Esploro il mondo degli oli essenziali puri doTERRA, testando aromi e il loro effetto su equilibrio emotivo, concentrazione e recupero di energia. Credo nel potere del loro impatto su salute, immunità e benessere. Condivido volentieri l’esperienza e svolgo aroma-test individuali su misura.",
+    "e91": "Prenota un test",
+    "e92": "Test sensoriale degli aromi",
+    "e93": "Scoperta degli oli essenziali puri e della risposta del vostro organismo a diverse famiglie aromatiche.",
+    "e94": "Selezione del profilo risorsa",
+    "e95": "Formazione di raccomandazioni individuali per concentrazione, calma, energia e recupero.",
+    "e96": "Pratica d’applicazione",
+    "e97": "Rituali semplici e sicuri per usare gli oli nel ritmo di una vita d’affari intensa.",
+    "e98": "Scrivimi",
+    "e99": "Scrivimi <em>ora.</em>",
+    "e100": "Aperta a nuovi progetti, partnership internazionali e compiti interessanti. Contattami su un messaggero comodo — possiamo discutere la tua richiesta in russo, inglese, italiano o spagnolo.",
+    "e101": "Telegram",
+    "e102": "WhatsApp",
+    "e103": "Instagram",
+    "e104": "Chiama",
+    "e105": "Olga Ikaeva — Private Legal & International Advisory",
+    "e106": "ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED"
+  },
+  "fr": {
+    "e1": "Компетенции",
+    "e2": "Опыт и языки",
+    "e3": "Личность",
+    "e4": "\n        Olga Ikaeva\n        <span>Private Practice &amp; Advisory</span>\n",
+    "e5": "doTERRA",
+    "e6": "Контакты",
+    "e7": "PRIVATE LEGAL & INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES",
+    "e8": "MONDE <em>sans</em> FRONTIÈRES",
+    "e9": "01 // POUR LES ÉTRANGERS EN RUSSIE",
+    "e10": "Aide juridique, protection des droits et accompagnement en Russie. Plus de 15 ans en droit.",
+    "e11": "Accompagnement complet des invités étrangers et des entreprises : des consultations juridiques à l’adaptation culturelle et commerciale en anglais, italien et espagnol.",
+    "e12": "En savoir plus",
+    "e13": "02 // PONTS VERS L'EUROPE",
+    "e14": "Je construis des ponts fiables de la Russie vers l'Europe : négociations, salons et achats.",
+    "e15": "10 ans d'organisation de la participation d'entreprises à des salons et négociations internationaux. Sélection de partenaires commerciaux selon votre demande, visites d'usines.",
+    "e16": "Me contacter",
+    "e17": "ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>",
+    "e18": "03 // ATELIER OF COMPETENCIES",
+    "e19": "Comment je peux être <em>utile.</em>",
+    "e20": "Aide juridique en Russie",
+    "e21": "Guide personnel (EN / IT / ES)",
+    "e22": "Accompagnement d’opérations et de visites",
+    "e23": "Soutien juridique et services d’accompagnement personnel en Russie",
+    "e24": "J’aide les étrangers, expatriés et entreprises étrangères à se sentir en confiance en Russie. Je combine protection juridique professionnelle et accompagnement personnel, avec possibilité de communiquer en anglais, italien et espagnol.",
+    "e25": "Consultations juridiques, vérification de documents et protection des intérêts des étrangers en Russie",
+    "e26": "Accompagnement personnalisé : programme culturel, logistique, questions quotidiennes et commerciales",
+    "e27": "Traduction et communication dans les échanges avec organisations et partenaires russes",
+    "e28": "Négociations (EN / IT / ES)",
+    "e29": "Salons internationaux",
+    "e30": "Recherche de partenaires en Europe",
+    "e31": "Coopération internationale, négociations, fournitures et salons",
+    "e32": "J’aide les entreprises russes et les particuliers à tisser des liens directs avec des partenaires européens et internationaux. Je m’appuie sur 10 ans d’expérience pratique dans l’organisation de négociations entre entreprises russes et étrangères et l’accompagnement de participations à des salons internationaux.",
+    "e33": "Préparation et accompagnement personnel de négociations commerciales avec des partenaires européens et internationaux",
+    "e34": "Organisation «clé en main» de la participation d’entreprises à des salons sectoriels internationaux",
+    "e35": "Lever des barrières linguistiques et interculturelles dans la communication internationale",
+    "e36": "Droit civil",
+    "e37": "Travail contractuel",
+    "e38": "Faillite des particuliers",
+    "e39": "Droit civil, foncier, du logement, faillite des particuliers",
+    "e40": "Pratique continue en droit depuis 2011 et une formation supérieure spécialisée en droit civil. J’assure une protection juridique amiable et contentieuse.",
+    "e41": "Rédaction, audit juridique et approbation de contrats de toute complexité",
+    "e42": "Représentation des intérêts devant les tribunaux",
+    "e43": "Achats en Europe",
+    "e44": "Produits des USA et d’Europe",
+    "e45": "Achat de biens à l’étranger",
+    "e46": "J’aide à trouver, vérifier et acheter des produits aux USA et en Europe.",
+    "e47": "Recherche d’articles, de marques ou de fournisseurs à l’étranger et négociations directes avec les vendeurs",
+    "e48": "Organisation de l’achat et accompagnement de la chaîne logistique jusqu’à la réception",
+    "e49": "Aide pour le paiement en roubles",
+    "e50": "Pour les particuliers",
+    "e51": "Voyages",
+    "e52": "Organisation de voyages en petit groupe en Italie, France et autres pays d’Europe",
+    "e53": "Voyages individuels avec immersion profonde dans la culture, la gastronomie, l’architecture et l’atmosphère des régions, sans l’agitation du tourisme de masse.",
+    "e54": "✦ Prochaine destination",
+    "e55": "Normandie et Bretagne, France — <strong>mai–juin 2027</strong>.",
+    "e56": "04 // HERITAGE & TRACK RECORD",
+    "e57": "Expérience, langues et <em>routes</em> du monde.",
+    "e58": "2013 — aujourd’hui",
+    "e59": "Accompagnement commercial international",
+    "e60": "Organisation de négociations entre entreprises russes, européennes et autres étrangères ; accompagnement complet de la participation à des salons internationaux.",
+    "e61": "2011 — aujourd’hui",
+    "e62": "Pratique juridique",
+    "e63": "Plus de 15 ans en droit : travail contractuel, protection juridique et conseil.",
+    "e64": "Formation juridique supérieure",
+    "e65": "Diplôme de juriste, spécialisation — «Droit civil».",
+    "e66": "2006 — aujourd'hui",
+    "e67": "Voyages en voiture et géographie sans frontières",
+    "e68": "Je voyage depuis 2006. J'ai roulé en voiture de Novossibirsk à Gibraltar et retour — 20 000 km à travers toute l'Europe. J'ai visité plus de 35 pays.",
+    "e69": "Portfolio linguistique",
+    "e70": "English — B2",
+    "e71": "Courant",
+    "e72": "Italiano — B2",
+    "e73": "Courant",
+    "e74": "Español — B2",
+    "e75": "Courant",
+    "e76": "Türkçe & Français & ქართული",
+    "e77": "En cours",
+    "e78": "Photo d’un salon international ou d’un voyage d’affaires — Olga Ikaeva",
+    "e79": "05 // CHARACTER & RHYTHM",
+    "e80": "La vitesse de la route et l'<em>énergie</em> de la danse.",
+    "e81": "Au-delà des contrats juridiques et des négociations internationales, je puise mon énergie dans le mouvement et le caractère.",
+    "e82": "01 // DRIVE & FREEDOM",
+    "e83": "Moto",
+    "e84": "Un amour pour la vie.",
+    "e85": "02 // PASSION & RHYTHM",
+    "e86": "Danses du Caucase",
+    "e87": "C’est le feu et la flamme dans mon âme.",
+    "e88": "06 // AROMA & SENSORY CULTURE",
+    "e89": "Huiles essentielles <em>doTERRA.</em>",
+    "e90": "J’explore le monde des huiles essentielles pures doTERRA, testant les arômes et leur effet sur l’équilibre émotionnel, la concentration et la récupération d’énergie. Je crois au pouvoir de leur impact sur la santé, l’immunité et le bien-être. Je partage volontiers mon expérience et réalise des aroma-tests individuels sur mesure.",
+    "e91": "Réserver un test",
+    "e92": "Test sensoriel des arômes",
+    "e93": "Découverte des huiles essentielles pures et de la réponse de votre organisme à différentes familles d’arômes.",
+    "e94": "Sélection du profil ressource",
+    "e95": "Élaboration de recommandations individuelles pour la concentration, le calme, l’énergie et la récupération.",
+    "e96": "Pratique d’application",
+    "e97": "Rituels simples et sûrs d’utilisation des huiles dans le rythme d’une vie professionnelle chargée.",
+    "e98": "Écrivez-moi",
+    "e99": "Écrivez-moi <em>maintenant.</em>",
+    "e100": "Ouverte aux nouveaux projets, partenariats internationaux et tâches intéressantes. Contactez-moi sur un messager pratique — nous pouvons discuter votre demande en russe, anglais, italien ou espagnol.",
+    "e101": "Telegram",
+    "e102": "WhatsApp",
+    "e103": "Instagram",
+    "e104": "Appeler",
+    "e105": "Olga Ikaeva — Private Legal & International Advisory",
+    "e106": "ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED"
+  },
+  "es": {
+    "e1": "Компетенции",
+    "e2": "Опыт и языки",
+    "e3": "Личность",
+    "e4": "\n        Olga Ikaeva\n        <span>Private Practice &amp; Advisory</span>\n",
+    "e5": "doTERRA",
+    "e6": "Контакты",
+    "e7": "PRIVATE LEGAL & INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES",
+    "e8": "MUNDO <em>sin</em> FRONTERAS",
+    "e9": "01 // PARA EXTRANJEROS EN RUSIA",
+    "e10": "Ayuda jurídica, protección de derechos y acompañamiento en Rusia. Más de 15 años en derecho.",
+    "e11": "Acompañamiento completo de huéspedes extranjeros y empresas: desde consultas jurídicas hasta la adaptación cultural y comercial en inglés, italiano y español.",
+    "e12": "Saber más",
+    "e13": "02 // PUENTES HACIA EUROPA",
+    "e14": "Construyo puentes fiables desde Rusia hacia Europa: negociaciones, ferias y compras.",
+    "e15": "10 años organizando la participación de empresas en ferias y negociaciones internacionales. Selección de socios comerciales bajo su petición, visitas a plantas.",
+    "e16": "Contáctame",
+    "e17": "ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>\n        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>",
+    "e18": "03 // ATELIER OF COMPETENCIES",
+    "e19": "Cómo puedo ser <em>útil.</em>",
+    "e20": "Ayuda jurídica en Rusia",
+    "e21": "Guía personal (EN / IT / ES)",
+    "e22": "Acompañamiento de operaciones y visitas",
+    "e23": "Apoyo jurídico y servicios de acompañamiento personal en Rusia",
+    "e24": "Ayudo a ciudadanos extranjeros, expats y empresas extranjeras a sentirse seguros en Rusia. Combino protección jurídica profesional y acompañamiento personal con posibilidad de comunicarse en inglés, italiano y español.",
+    "e25": "Consultas jurídicas, revisión de documentos y protección de los intereses de extranjeros en Rusia",
+    "e26": "Acompañamiento personal: programa cultural, logística, asuntos cotidianos y comerciales",
+    "e27": "Traducción y comunicación al tratar con organizaciones y socios rusos",
+    "e28": "Negociaciones (EN / IT / ES)",
+    "e29": "Ferias internacionales",
+    "e30": "Búsqueda de socios en Europa",
+    "e31": "Cooperación internacional, negociaciones, suministros y ferias",
+    "e32": "Ayudo a empresas rusas y particulares a establecer vínculos directos con socios europeos e internacionales. Me apoyo en 10 años de experiencia práctica organizando negociaciones entre empresas rusas y extranjeras, así como en el acompañamiento de participaciones en ferias internacionales.",
+    "e33": "Preparación y acompañamiento personal de negociaciones comerciales con socios europeos e internacionales",
+    "e34": "Organización «llave en mano» de la participación de empresas en ferias sectoriales internacionales",
+    "e35": "Eliminación de barreras lingüísticas y transculturales en la comunicación internacional",
+    "e36": "Derecho civil",
+    "e37": "Trabajo contractual",
+    "e38": "Quiebra de personas físicas",
+    "e39": "Derecho civil, de la tierra, de la vivienda, quiebra de personas físicas",
+    "e40": "Práctica continua en derecho desde 2011 y formación superior especializada en derecho civil. Brindo protección jurídica en vía extrajudicial y judicial.",
+    "e41": "Redacción, auditoría jurídica y aprobación de contratos de cualquier complejidad",
+    "e42": "Representación de intereses en los tribunales",
+    "e43": "Compras en Europa",
+    "e44": "Productos de EE. UU. y Europa",
+    "e45": "Compra de bienes en el extranjero",
+    "e46": "Ayudo a encontrar, verificar y adquirir productos en EE. UU. y Europa.",
+    "e47": "Búsqueda de artículos, marcas o proveedores en el extranjero y negociaciones directas con vendedores",
+    "e48": "Organización de la compra y acompañamiento de la cadena logística hasta la recepción",
+    "e49": "Ayuda con el pago en rublos",
+    "e50": "Para particulares",
+    "e51": "Viajes",
+    "e52": "Organización de viajes en pequeño grupo a Italia, Francia y otros países europeos",
+    "e53": "Viajes individuales con inmersión profunda en la cultura, gastronomía, arquitectura y atmósfera de las regiones, sin el bullicio del turismo masivo.",
+    "e54": "✦ Próximo destino",
+    "e55": "Normandía y Bretaña, Francia — <strong>mayo–junio de 2027</strong>.",
+    "e56": "04 // HERITAGE & TRACK RECORD",
+    "e57": "Experiencia, idiomas y <em>caminos</em> del mundo.",
+    "e58": "2013 — actualidad",
+    "e59": "Acompañamiento empresarial internacional",
+    "e60": "Organización de negociaciones entre empresas rusas, europeas y otras extranjeras; acompañamiento completo de la participación en ferias internacionales.",
+    "e61": "2011 — actualidad",
+    "e62": "Práctica jurídica",
+    "e63": "Más de 15 años en derecho: trabajo contractual, protección jurídica y consultoría.",
+    "e64": "Educación jurídica superior",
+    "e65": "Diploma de jurista, especialización — «Derecho civil».",
+    "e66": "2006 — actualidad",
+    "e67": "Viajes en coche y geografía sin fronteras",
+    "e68": "Viajo desde 2006. Recorrí en coche desde Novosibirsk hasta Gibraltar y de regreso — 20.000 km por toda Europa. He visitado más de 35 países.",
+    "e69": "Portafolio de idiomas",
+    "e70": "English — B2",
+    "e71": "Fluido",
+    "e72": "Italiano — B2",
+    "e73": "Fluido",
+    "e74": "Español — B2",
+    "e75": "Fluido",
+    "e76": "Türkçe & Français & ქართული",
+    "e77": "En curso",
+    "e78": "Foto de una feria internacional o un viaje de negocios — Olga Ikaeva",
+    "e79": "05 // CHARACTER & RHYTHM",
+    "e80": "La velocidad del camino y la <em>energía</em> de la danza.",
+    "e81": "Más allá de los contratos jurídicos y las negociaciones internacionales, saco energía del movimiento y del carácter.",
+    "e82": "01 // DRIVE & FREEDOM",
+    "e83": "Motocicleta",
+    "e84": "Un amor para toda la vida.",
+    "e85": "02 // PASSION & RHYTHM",
+    "e86": "Danzas del Cáucaso",
+    "e87": "Es fuego y llama en mi alma.",
+    "e88": "06 // AROMA & SENSORY CULTURE",
+    "e89": "Aceites esenciales <em>doTERRA.</em>",
+    "e90": "Exploro el mundo de los aceites esenciales puros doTERRA, probando aromas y su efecto en el equilibrio emocional, la concentración y la recuperación de energía. Creo en el poder de su impacto en la salud, la inmunidad y el bienestar. Comparto con gusto mi experiencia y realizo aroma-tests individuales a medida.",
+    "e91": "Reservar una prueba",
+    "e92": "Prueba sensorial de aromas",
+    "e93": "Acercamiento a los aceites esenciales puros y la respuesta de su organismo a distintos grupos aromáticos.",
+    "e94": "Selección del perfil recurso",
+    "e95": "Formación de recomendaciones individuales para el enfoque, la calma, la energía y la recuperación.",
+    "e96": "Práctica de aplicación",
+    "e97": "Rituales simples y seguros para usar aceites en el ritmo de una vida profesional intensa.",
+    "e98": "Escríbeme",
+    "e99": "Escríbeme <em>ahora.</em>",
+    "e100": "Abierta a nuevos proyectos, cooperación internacional y tareas interesantes. Contáctame en un mensajero cómodo — podemos tratar tu solicitud en ruso, inglés, italiano o español.",
+    "e101": "Telegram",
+    "e102": "WhatsApp",
+    "e103": "Instagram",
+    "e104": "Llamar",
+    "e105": "Olga Ikaeva — Private Legal & International Advisory",
+    "e106": "ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED"
+  }
+};
+
+function setLang(code) {
+  const t = translations[code];
+  if (!t) return;
+  function walk(node) {
+    if (node.nodeType !== 1) return;
+    const key = node.getAttribute('data-i18n');
+    if (key && t[key] !== undefined) { node.innerHTML = t[key]; return; }
+    const altKey = node.getAttribute('data-i18n-alt');
+    if (altKey && t[altKey] !== undefined) node.alt = t[altKey];
+    for (let i = 0; i < node.children.length; i++) walk(node.children[i]);
+  }
+  walk(document.body);
+  document.querySelectorAll('.lang-btn').forEach(function (btn) {
+    btn.classList.toggle('active', btn.getAttribute('onclick').indexOf("'" + code + "'") !== -1);
+  });
+  document.documentElement.lang = code;
+}
+</script><body><body>
+<header>
+<div class="container nav-wrap">
+<nav class="nav-left">
+<a data-i18n="e1" href="#competencies">Компетенции</a>
+<a data-i18n="e2" href="#experience">Опыт и языки</a>
+<a data-i18n="e3" href="#lifestyle">Личность</a>
+</nav>
+<a class="brand" data-i18n="e4" href="#">
+        Olga Ikaeva
+        <span>Private Practice &amp; Advisory</span>
+</a>
+<div class="nav-right">
+<a data-i18n="e5" href="#doterra">doTERRA</a>
+<a data-i18n="e6" href="#contact">Контакты</a>
+<div aria-label="Language switcher" class="lang-switcher">
+<button class="lang-btn active" onclick="setLang('ru')">RU</button>
+<button class="lang-btn" onclick="setLang('en')">EN</button>
+<button class="lang-btn" onclick="setLang('it')">IT</button>
+<button class="lang-btn" onclick="setLang('fr')">FR</button>
+<button class="lang-btn" onclick="setLang('es')">ES</button>
+</div>
+</div>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="container">
+<div class="hero-top-tag" data-i18n="e7">PRIVATE LEGAL &amp; INTERNATIONAL ADVISORY • RU / EN / IT / FR / ES</div>
+<h1 class="hero-title" data-i18n="e8">МИР <em>без</em> ГРАНИЦ</h1>
+<div class="hero-grid">
+<div class="hero-card">
+<div>
+<div class="step-code" data-i18n="e9">01 // ДЛЯ ИНОСТРАННЫХ ГРАЖДАН В РФ</div>
+<h2 data-i18n="e10">Юридическая помощь, правовая защита и сопровождение в России. Более 15 лет в юриспруденции.</h2>
+<p data-i18n="e11">Полное сопровождение иностранных гостей и бизнеса: от правовых консультаций до культурной и деловой адаптации на английском, итальянском и испанском языках.</p>
+</div>
+<a class="btn-primary" data-i18n="e12" href="#competencies">Подробнее</a>
+</div>
+<div class="hero-portrait-wrap">
+<img alt="Olga Ikaeva — Private Legal &amp; International Advisory" src="hero-photo.png"/>
+</div>
+<div class="hero-card">
+<div>
+<div class="step-code" data-i18n="e13">02 // МОСТЫ В ЕВРОПУ</div>
+<h2 data-i18n="e14">Настраиваю надёжные мосты из России в Европу: переговоры, выставки и закупки.</h2>
+<p data-i18n="e15">10 лет организации участия компаний в международных выставках и переговорах. Подбор бизнес-партнеров под ваш запрос, посещение производств.</p>
+</div>
+<a class="btn-primary" data-i18n="e16" href="#contact">Связаться со мной</a>
+</div>
+</div>
+</div>
+</section>
+<div class="ticker">
+<div class="ticker-track" data-i18n="e17">
+        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>
+        ENGLISH (B2) <span>•</span> ITALIANO (B2) <span>•</span> ESPAÑOL (B2) <span>•</span> TÜRKÇE (Learning) <span>•</span> FRANÇAIS (Learning) <span>•</span> ქართული (Learning) <span>•</span>
+</div>
+</div>
+<section id="competencies">
+<div class="container">
+<div class="section-kicker" data-i18n="e18">03 // ATELIER OF COMPETENCIES</div>
+<h2 class="section-heading" data-i18n="e19">Чем я могу быть <em>полезна.</em></h2>
+<div class="comp-grid">
+<div class="comp-card">
+<div>
+<div class="badge-row">
+<span class="badge" data-i18n="e20">Юридическая помощь в РФ</span>
+<span class="badge" data-i18n="e21">Персональный гид (EN / IT / ES)</span>
+<span class="badge" data-i18n="e22">Сопровождение сделок и визитов</span>
+</div>
+<h3 data-i18n="e23">Юридическая поддержка и услуги персонального сопровождающего в России</h3>
+<p data-i18n="e24">Помогаю иностранным гражданам, экспатам и зарубежным компаниям уверенно чувствовать себя в России. Сочетаю профессиональную юридическую защиту и персональное сопровождение с возможностью общения на английском, итальянском и испанском языках.</p>
+</div>
+<ul class="comp-list">
+<li data-i18n="e25">Правовые консультации, проверка документов и защита интересов иностранных граждан в России</li>
+<li data-i18n="e26">Индивидуальное сопровождение: культурная программа, логистика, бытовые и деловые вопросы</li>
+<li data-i18n="e27">Перевод и коммуникация при взаимодействии с российскими организациями и партнёрами</li>
+</ul>
+</div>
+<div class="comp-card">
+<div>
+<div class="badge-row">
+<span class="badge" data-i18n="e28">Переговоры (EN / IT / ES)</span>
+<span class="badge" data-i18n="e29">Международные выставки</span>
+<span class="badge" data-i18n="e30">Поиск партнёров в Европе</span>
+</div>
+<h3 data-i18n="e31">Международная кооперация, переговоры, поставки и выставки</h3>
+<p data-i18n="e32">Помогаю российскому бизнесу и частным лицам выстраивать прямые связи с европейскими и международными партнёрами. Опираюсь на 10-летний практический опыт организации переговоров между российскими и зарубежными компаниями, а также сопровождения участия в международных выставках.</p>
+</div>
+<ul class="comp-list">
+<li data-i18n="e33">Подготовка и личное сопровождение деловых переговоров с европейскими и международными партнёрами</li>
+<li data-i18n="e34">Организация участия компаний в международных отраслевых выставках «под ключ»</li>
+<li data-i18n="e35">Снятие языкового и кросс-культурного барьера в международной коммуникации</li>
+</ul>
+</div>
+<div class="comp-card">
+<div>
+<div class="badge-row">
+<span class="badge" data-i18n="e36">Гражданское право</span>
+<span class="badge" data-i18n="e37">Договорная работа</span>
+<span class="badge" data-i18n="e38">Банкротство физлиц</span>
+</div>
+<h3 data-i18n="e39">Гражданское, земельное, жилищное право, банкротство граждан</h3>
+<p data-i18n="e40">Непрерывная практика в юриспруденции с 2011 года и профильное высшее образование по специализации «Гражданское право». Обеспечиваю правовую защиту во внесудебном и судебном порядке.</p>
+</div>
+<ul class="comp-list">
+<li data-i18n="e41">Разработка, правовой аудит и согласование договоров любой сложности</li>
+<li data-i18n="e42">Представление интересов в суде</li>
+</ul>
+</div>
+<div class="comp-card">
+<div>
+<div class="badge-row">
+<span class="badge" data-i18n="e43">Байинг в Европе</span>
+<span class="badge" data-i18n="e44">Товары из США и Европы</span>
+</div>
+<h3 data-i18n="e45">Закупки товаров за рубежом</h3>
+<p data-i18n="e46">Помогаю находить, проверять и приобретать товары в США и Европе.</p>
+</div>
+<ul class="comp-list">
+<li data-i18n="e47">Поиск нужных позиций, брендов или поставщиков за рубежом и прямые переговоры с продавцами</li>
+<li data-i18n="e48">Организация выкупа и сопровождение логистической цепочки до получения</li>
+<li data-i18n="e49">Помощь с оплатой рублями</li>
+</ul>
+</div>
+<div class="comp-card featured">
+<div>
+<div class="badge-row">
+<span class="badge" data-i18n="e50">Для физлиц</span>
+<span class="badge" data-i18n="e51">Путешествия</span>
+</div>
+<h3 data-i18n="e52">Организация камерных туров в Италию, Францию, другие страны Европы</h3>
+<p data-i18n="e53">Индивидуальные путешествия с глубоким погружением в культуру, гастрономию, архитектуру и атмосферу регионов без суеты массового туризма.</p>
+</div>
+<div class="tour-highlight">
+<strong data-i18n="e54">✦ Ближайшее направление</strong>
+<p data-i18n="e55" style="margin-bottom: 0; color: var(--text);">Нормандия и Бретань, Франция — <strong>май–июнь 2027 года</strong>.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="experience">
+<div class="container">
+<div class="section-kicker" data-i18n="e56">04 // HERITAGE &amp; TRACK RECORD</div>
+<h2 class="section-heading" data-i18n="e57">Опыт, языки и <em>дороги</em> мира.</h2>
+<div class="exp-layout">
+<div class="exp-left-col">
+<div class="timeline">
+<div class="timeline-item">
+<div class="timeline-year" data-i18n="e58">2013 — н.в.</div>
+<h3 data-i18n="e59">Международное бизнес-сопровождение</h3>
+<p data-i18n="e60">Организация переговоров между российскими, европейскими и другими иностранными компаниями; полное сопровождение участия в международных выставках.</p>
+</div>
+<div class="timeline-item">
+<div class="timeline-year" data-i18n="e61">2011 — н.в.</div>
+<h3 data-i18n="e62">Юридическая практика</h3>
+<p data-i18n="e63">Более 15 лет в юриспруденции: договорная работа, правовая защита и консалтинг.</p>
+</div>
+<div class="timeline-item">
+<div class="timeline-year">2008 — 2013</div>
+<h3 data-i18n="e64">Высшее юридическое образование</h3>
+<p data-i18n="e65">Диплом юриста, специализация — «Гражданское право».</p>
+</div>
+<div class="timeline-item">
+<div class="timeline-year" data-i18n="e66">2006 — н.в.</div>
+<h3 data-i18n="e67">Автопутешествия и география без границ</h3>
+<p data-i18n="e68">Путешествую с 2006 года. Проехала на автомобиле из Новосибирска до Гибралтара и обратно — 20 000 км пути через всю Европу. Посетила более 35 стран.</p>
+</div>
+</div>
+<div class="lang-box">
+<h3 data-i18n="e69">Языковой портфель</h3>
+<div class="lang-grid">
+<div class="lang-pill">
+<strong data-i18n="e70">English — B2</strong>
+<span data-i18n="e71">Свободный</span>
+</div>
+<div class="lang-pill">
+<strong data-i18n="e72">Italiano — B2</strong>
+<span data-i18n="e73">Свободный</span>
+</div>
+<div class="lang-pill">
+<strong data-i18n="e74">Español — B2</strong>
+<span data-i18n="e75">Свободный</span>
+</div>
+<div class="lang-pill">
+<strong data-i18n="e76">Türkçe &amp; Français &amp; ქართული</strong>
+<span data-i18n="e77">В процессе изучения</span>
+</div>
+</div>
+</div>
+</div>
+<div class="exp-right-col">
+<div class="travel-photo-frame">
+<img alt="Фото с международной выставки или деловой поездки — Olga Ikaeva" data-i18n-alt="e78" src="travel.jpg"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="lifestyle">
+<div class="container">
+<div class="section-kicker" data-i18n="e79">05 // CHARACTER &amp; RHYTHM</div>
+<div class="lifestyle-header">
+<h2 class="section-heading" data-i18n="e80">Скорость дороги и <em>энергия</em> танца.</h2>
+<p class="lifestyle-intro" data-i18n="e81">
+            За пределами юридических контрактов и международных переговоров я черпаю энергию в движении и характере.
+          </p>
+</div>
+<div class="lifestyle-editorial">
+<div class="life-card moto">
+<div class="life-photo-box">
+<span class="life-tag" data-i18n="e82">01 // DRIVE &amp; FREEDOM</span>
+<img alt="Olga Ikaeva — Motorcycle" src="moto.jpg"/>
+</div>
+<div class="life-caption">
+<strong data-i18n="e83">Мотоцикл</strong>
+<p data-i18n="e84">Любовь на всю жизнь.</p>
+</div>
+</div>
+<div class="life-card dance">
+<div class="life-photo-box">
+<span class="life-tag" data-i18n="e85">02 // PASSION &amp; RHYTHM</span>
+<img alt="Olga Ikaeva — Caucasian Dance" src="dance.jpg"/>
+</div>
+<div class="life-caption">
+<strong data-i18n="e86">Кавказские танцы</strong>
+<p data-i18n="e87">Это огонь и пламя в моей душе.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="doterra">
+<div class="container">
+<div class="aroma-box">
+<div>
+<div class="section-kicker" data-i18n="e88">06 // AROMA &amp; SENSORY CULTURE</div>
+<h2 class="section-heading" data-i18n="e89" style="margin-bottom: 18px;">Эфирные масла <em>doTERRA.</em></h2>
+<p data-i18n="e90" style="font-size: 15px; color: var(--muted); margin-bottom: 28px;">
+              Исследую мир чистых эфирных масел doTERRA, тестирую ароматы и их влияние на эмоциональный баланс, концентрацию и восстановление энергии. Уверена в силе их влияния на здоровье, иммунитет и прекрасное самочувствие. С удовольствием делюсь опытом и провожу индивидуальные ароматестирования под ваш запрос.
+            </p>
+<a class="btn-primary" data-i18n="e91" href="https://t.me/olga_ikaeva" rel="noopener" target="_blank">Записаться на тестирование</a>
+</div>
+<div class="aroma-steps">
+<div class="aroma-step">
+<strong data-i18n="e92">01. Сенсорное тестирование ароматов</strong>
+<p data-i18n="e93">Знакомство с чистыми эфирными маслами и откликом вашего организма на разные группы ароматов.</p>
+</div>
+<div class="aroma-step">
+<strong data-i18n="e94">02. Подбор ресурсного профиля</strong>
+<p data-i18n="e95">Формирование индивидуальных рекомендаций для фокуса, спокойствия, энергии и восстановления.</p>
+</div>
+<div class="aroma-step">
+<strong data-i18n="e96">03. Практика применения</strong>
+<p data-i18n="e97">Простые и безопасные ритуалы использования масел в ритме насыщенной деловой жизни.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="contact-section" id="contact">
+<div class="container">
+<div class="contact-layout">
+<div class="contact-photo-wrap">
+<img alt="Olga Ikaeva — Private Legal &amp; International Advisory" src="business-smile.jpg"/>
+</div>
+<div class="contact-content">
+<div class="section-kicker" data-i18n="e98" style="color: #DFC79E;">07 // PRIVATE CONCIERGE &amp; CONTACT</div>
+<h2 class="section-heading" data-i18n="e99">Напишите мне <em>сейчас.</em></h2>
+<p class="contact-desc" data-i18n="e100">
+              Открыта к новым проектам, международному партнёрству и интересным задачам. Свяжитесь со мной в удобном мессенджере — мы сможем обсудить ваш запрос на русском, английском, итальянском или испанском языке.
+            </p>
+<div class="contact-buttons">
+<a class="btn-contact" data-i18n="e101" href="https://t.me/olga_ikaeva" rel="noopener" target="_blank">Telegram</a>
+<a class="btn-contact" data-i18n="e102" href="https://wa.me/79059592440" rel="noopener" target="_blank">WhatsApp</a>
+<a class="btn-contact" data-i18n="e103" href="https://www.instagram.com/honda_biker/" rel="noopener" target="_blank">Instagram</a>
+<a class="btn-contact" data-i18n="e104" href="tel:+79059592440">Позвонить</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="container footer-wrap">
+<div data-i18n="e105">Olga Ikaeva — Private Legal &amp; International Advisory</div>
+<div data-i18n="e106">ENGLISH • ITALIANO • ESPAÑOL • FRANÇAIS • РУССКИЙ © 2026 ALL RIGHTS RESERVED</div>
+</div>
+</footer>
+</body></body>
+</html>
